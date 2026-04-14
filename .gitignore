@@ -1,0 +1,64 @@
+# Archivos del Sistema
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node modules (si usamos npm)
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# IDEs
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Temporales
+*.tmp
+*.bak
+.temp/
+
+# Base de datos (cuando se agregue)
+*.db
+*.sqlite
+*.sqlite3
+
+# Env variables
+.env
+.env.local
+.env.*.local
+
+# Build/Dist
+dist/
+build/
+*.min.js
+*.min.css
+
